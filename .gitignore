@@ -1,0 +1,79 @@
+##################################
+# Secrets / Environment Variables
+##################################
+.env
+.env.*
+*.key
+*.pem
+*.secret
+secrets.*
+config.local.*
+settings.local.*
+
+##################################
+# Chroma / Vector DB (local data)
+##################################
+# Chroma persistent storage (DO NOT COMMIT)
+chroma/
+chroma_db/
+chroma-data/
+**/chroma*/
+**/chroma-*/**
+**/data_level*.bin
+**/*.bin
+
+##################################
+# LangChain / RAG runtime artifacts
+##################################
+cache/
+logs/
+outputs/
+runs/
+storage/
+tmp/
+temp/
+
+##################################
+# Python
+##################################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+ENV/
+env/
+
+##################################
+# Jupyter
+##################################
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+##################################
+# VS Code / IDE
+##################################
+.vscode/
+.idea/
+*.code-workspace
+
+##################################
+# OS
+##################################
+.DS_Store
+Thumbs.db
+desktop.ini
+
+##################################
+# Git / Misc
+##################################
+*.log
+*.tmp
+*.swp
+*.bak
